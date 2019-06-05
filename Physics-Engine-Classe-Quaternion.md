@@ -32,7 +32,7 @@ Eles são compactos, não sofrem com a gimbal lock e podem ser facilmente interp
 **Lerp**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna uma interpolação linear entre dois Quaternions.```<br/>
 **Slerp**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna a interpolação entre dois Quaternions, usando interpolação linear esférica.```<br/>
 **Invert**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o Quaternion invertido e normalizado.```<br/>
-**Barycentric**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna as coordenadas cartesianas 4D de um ponto especificado em coordenadas baricêntricas de um triângulo 2D.```<br/>
+**Barycentric**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna as coordenadas cartesianas 4D de um ponto especificado em coordenadas baricêntricas em relação a um triângulo 2D.```<br/>
 **Logarithm**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o logaritmo natural do Quaternion especificado.```<br/>
 **RotationAxis**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna um Quaternion dado uma rotação e um eixo.```<br/>
 **RotationYawPitchRoll**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna um Quaternion dado um valor de yaw, pitch e roll.```<br/>
