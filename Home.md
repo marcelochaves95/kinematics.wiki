@@ -1,6 +1,6 @@
 # **Bem-vindo a documentação do Physics Engine!**
 
-## [Classe Mathematics](https://github.com/marcelochaves95/physics-engine/wiki/Physics-Engine---Classe-Mathematics#classe-mathematics)
+## [Classe Mathematics](https://github.com/marcelochaves95/physics-engine/wiki/Physics-Engine---Classe-Mathematics)
 
 ## [Classe Quaternion](https://github.com/marcelochaves95/physics-engine/wiki/Physics-Engine---Classe-Mathematics#classe-mathematics)
 
