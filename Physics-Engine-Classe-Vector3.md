@@ -49,9 +49,9 @@ Essa estrutura é usada em toda a Unity para passar posições 3D e direções a
 **Transform**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o transforma de um vetor 3D pela rotação dada.```<br/>
 
 ## **Operadores**
-**operator +**&nbsp;&nbsp;&nbsp;&nbsp;```Soma dois Quaternion.```<br/>
-**operator -**&nbsp;&nbsp;&nbsp;&nbsp;```Subtrai um Quaternion do outro.```<br/>
-<b>operator *</b>&nbsp;&nbsp;&nbsp;&nbsp;```Multiplica um Quaternion por um escalar.```<br/>
-<b>operator /</b>&nbsp;&nbsp;&nbsp;&nbsp;```Divide um Quaternion por um escalar.```<br/>
-<b>operator ==</b>&nbsp;&nbsp;&nbsp;&nbsp;```Retorna verdadeiro se dois Quaternion forem iguais.```<br/>
-<b>operator !=</b>&nbsp;&nbsp;&nbsp;&nbsp;```Retorna verdadeiro se os Quaternion forem diferentes.```<br/>
+**operator +**&nbsp;&nbsp;&nbsp;&nbsp;```Soma dois Vector3.```<br/>
+**operator -**&nbsp;&nbsp;&nbsp;&nbsp;```Subtrai um Vector3 do outro.```<br/>
+<b>operator *</b>&nbsp;&nbsp;&nbsp;&nbsp;```Multiplica um Vector3 por um escalar.```<br/>
+<b>operator /</b>&nbsp;&nbsp;&nbsp;&nbsp;```Divide um Vector3 por um escalar.```<br/>
+<b>operator ==</b>&nbsp;&nbsp;&nbsp;&nbsp;```Retorna verdadeiro se dois Vector3 forem iguais.```<br/>
+<b>operator !=</b>&nbsp;&nbsp;&nbsp;&nbsp;```Retorna verdadeiro se os Vector3 forem diferentes.```<br/>
