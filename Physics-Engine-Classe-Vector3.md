@@ -46,7 +46,7 @@ Essa estrutura é usada em toda a Unity para passar posições 3D e direções a
 **Min**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna um vetor contendo os menores componentes dos vetores especificados.```<br/>
 **Reflect**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o reflexo de um vetor em uma superfície que possui a normal especificada.```<br/>
 **Refract**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna a fração de um vetor de uma superfície que tem o normal e o índice especificados.```<br/>
-**Transform**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o transforma de um vetor 3D pela rotação dada.```<br/>
+**Transform**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o transforma de um Vector3 pela rotação dada.```<br/>
 
 ## **Operadores**
 **operator +**&nbsp;&nbsp;&nbsp;&nbsp;```Soma dois Vector3.```<br/>
