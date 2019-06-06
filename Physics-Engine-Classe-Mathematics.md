@@ -28,3 +28,4 @@ Uma coleção de funções matemáticas comuns.
 **Sin**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o seno do ângulo do valor do parâmetro.```<br/>
 **Sqrt**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna a raiz quadrada do valor do parâmetro.```<br/>
 **Tan**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna a tangente do ângulo do valor do parâmetro em radianos.```<br/>
+
