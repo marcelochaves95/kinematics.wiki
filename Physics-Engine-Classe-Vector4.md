@@ -41,7 +41,7 @@ Esta estrutura é usada em alguns lugares para representar quatro vetores compon
 **Normalize**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna a conversão do vetor em um vetor unitário```<br/>
 **Max**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna um vetor contendo os maiores componentes dos vetores de origem.```<br/>
 **Min**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna um vetor contendo os menores componentes dos vetores especificados.```<br/>
-**Transform**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o Transform um vetor 4D pela rotação dada```<br/>
+**Transform**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o Transform um vetor 4D pela rotação dada.```<br/>
 
 ## **Operadores**
 **operator +**&nbsp;&nbsp;&nbsp;&nbsp;```Soma dois Quaternion.```<br/>
