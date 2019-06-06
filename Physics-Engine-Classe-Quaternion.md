@@ -37,3 +37,11 @@ Eles são compactos, não sofrem com a gimbal lock e podem ser facilmente interp
 **RotationAxis**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna um Quaternion dado uma rotação e um eixo.```<br/>
 **RotationYawPitchRoll**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna um Quaternion dado um valor de yaw, pitch e roll.```<br/>
 **Squad**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna a interpolação entre quaternions, usando a interpolação quadrangular esférica.```<br/>
+
+## **Operadores**
+**operator +**&nbsp;&nbsp;&nbsp;&nbsp;```Soma dois vetores.```<br/>
+**operator -**&nbsp;&nbsp;&nbsp;&nbsp;```Subtrai um vetor do outro.```<br/>
+<b>operator *</b>&nbsp;&nbsp;&nbsp;&nbsp;```Multiplica um vetor por um escalar.```<br/>
+<b>operator /</b>&nbsp;&nbsp;&nbsp;&nbsp;```Divide um vetor por um escalar.```<br/>
+<b>operator ==</b>&nbsp;&nbsp;&nbsp;&nbsp;```Retorna verdadeiro se dois vetores forem iguais.```<br/>
+<b>operator !=</b>&nbsp;&nbsp;&nbsp;&nbsp;```Retorna verdadeiro se os vetores forem diferentes.```<br/>
