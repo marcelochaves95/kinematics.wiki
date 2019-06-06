@@ -4,6 +4,9 @@
 
 ## [Classe Quaternion](https://github.com/marcelochaves95/physics-engine/wiki/Physics-Engine-Classe-Quaternion)
 
+## [Classe RigidbodyCinematic](https://github.com/marcelochaves95/physics-engine/wiki/Physics-Engine-Classe-RigidbodyCinematic)
+
 ## [Classe Vector3](https://github.com/marcelochaves95/physics-engine/wiki/Physics-Engine-Classe-Vector3)
 
 ## [Classe Vector4](https://github.com/marcelochaves95/physics-engine/wiki/Physics-Engine-Classe-Vector4)
+
