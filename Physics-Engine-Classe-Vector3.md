@@ -5,6 +5,8 @@ Estrutura em PhysicsEngine/MathModule
 
 Representação de vetores e pontos 3D.
 
+Essa estrutura é usada em toda a Unity para passar posições 3D e direções ao redor. Também contém funções para executar operações vetoriais comuns.
+
 ## **Propriedades Estáticas**
 **Back**&nbsp;&nbsp;&nbsp;&nbsp;```Abreviação para escrever Vector3(0, 0, -1).```<br/>
 **Down**&nbsp;&nbsp;&nbsp;&nbsp;```Abreviação para escrever Vector3(0, -1, 0).```<br/>
