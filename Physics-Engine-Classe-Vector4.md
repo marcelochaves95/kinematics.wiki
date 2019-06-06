@@ -41,13 +41,13 @@ Esta estrutura é usada em alguns lugares para representar quatro vetores compon
 **Normalize**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna a conversão do vetor em um vetor unitário```<br/>
 **Max**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna um vetor contendo os maiores componentes dos vetores de origem.```<br/>
 **Min**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna um vetor contendo os menores componentes dos vetores especificados.```<br/>
-**Transform**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o Transform um vetor 4D pela rotação dada.```<br/>
+**Transform**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o Transform de um Vector4 pela rotação dada.```<br/>
 
 ## **Operadores**
-**operator +**&nbsp;&nbsp;&nbsp;&nbsp;```Soma dois Quaternion.```<br/>
-**operator -**&nbsp;&nbsp;&nbsp;&nbsp;```Subtrai um Quaternion do outro.```<br/>
-<b>operator *</b>&nbsp;&nbsp;&nbsp;&nbsp;```Multiplica um Quaternion por um escalar.```<br/>
-<b>operator /</b>&nbsp;&nbsp;&nbsp;&nbsp;```Divide um Quaternion por um escalar.```<br/>
-<b>operator ==</b>&nbsp;&nbsp;&nbsp;&nbsp;```Retorna verdadeiro se dois Quaternion forem iguais.```<br/>
-<b>operator !=</b>&nbsp;&nbsp;&nbsp;&nbsp;```Retorna verdadeiro se os Quaternion forem diferentes.```<br/>
+**operator +**&nbsp;&nbsp;&nbsp;&nbsp;```Soma dois Vector4.```<br/>
+**operator -**&nbsp;&nbsp;&nbsp;&nbsp;```Subtrai um Vector4 do outro.```<br/>
+<b>operator *</b>&nbsp;&nbsp;&nbsp;&nbsp;```Multiplica um Vector4 por um escalar.```<br/>
+<b>operator /</b>&nbsp;&nbsp;&nbsp;&nbsp;```Divide um Vector4 por um escalar.```<br/>
+<b>operator ==</b>&nbsp;&nbsp;&nbsp;&nbsp;```Retorna verdadeiro se dois Vector4 forem iguais.```<br/>
+<b>operator !=</b>&nbsp;&nbsp;&nbsp;&nbsp;```Retorna verdadeiro se os Vector4 forem diferentes.```<br/>
 
