@@ -13,5 +13,5 @@ O Box Collider é uma colisão básica em forma de cubo primitivo.
 ## **Funções Públicas**
 **GetSize**&nbsp;&nbsp;&nbsp;&nbsp;``Retorna o Vector.3 .```<br/>
 **GetMin**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o min.```<br/>
-**GetMax**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o max.```
-**ScaleMagnitude**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o comprimento desse vetor (somente leitura).```
+**GetMax**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o max.```<br/>
+**ScaleMagnitude**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o comprimento desse vetor (somente leitura).```<br/>
