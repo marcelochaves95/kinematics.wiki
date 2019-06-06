@@ -26,7 +26,7 @@ Esta estrutura é usada em alguns lugares para representar quatro vetores compon
 
 ## **Funções Públicas**
 **Equals**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna verdadeiro se o vetor dado for exatamente igual a esse vetor.```<br/>
-**GetHashCode**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna um código hash para esta instância```<br/>
+**GetHashCode**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna um código hash para esta instância.```<br/>
 **ToString**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna uma string descrevendo o objeto.```
 
 ## **Funções Estáticas**
