@@ -24,9 +24,9 @@ Representação de vetores e pontos 3D.
 **Vector3**&nbsp;&nbsp;&nbsp;&nbsp;```Cria um novo vetor com determinados componentes x, y, z.```<br/>
 
 ## **Funções Públicas**
-**Equals**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna verdadeiro se o vetor dado for exatamente igual a esse vetor.```<br/>
+**Equals**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna verdadeiro se dois vetores forem iguais.```<br/>
 **GetHashCode**&nbsp;&nbsp;&nbsp;&nbsp;```Usado para permitir que Vector3 sejam usados como chaves em tabelas de hash.```<br/>
-**ToString**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna uma string bem formatada para esse vetor.```<br/>
+**ToString**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna uma string descrevendo o objeto.```<br/>
 
 ## **Funções Estáticas**
 **Barycentric**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna as coordenadas cartesianas 3D de um ponto especificado em coordenadas baricêntricas em relação a um triângulo 3D.```<br/>
@@ -49,7 +49,7 @@ Representação de vetores e pontos 3D.
 ## **Operadores**
 **operator +**&nbsp;&nbsp;&nbsp;&nbsp;```Soma dois vetores.```<br/>
 **operator -**&nbsp;&nbsp;&nbsp;&nbsp;```Subtrai um vetor do outro.```<br/>
-<b>operator *</b>&nbsp;&nbsp;&nbsp;&nbsp;```Multiplica um vetor por um número.```<br/>
-<b>operator /</b>&nbsp;&nbsp;&nbsp;&nbsp;```Divide um vetor por um número.```<br/>
-<b>operator ==</b>&nbsp;&nbsp;&nbsp;&nbsp;```Retorna verdadeiro se dois vetores forem aproximadamente iguais.```<br/>
+<b>operator *</b>&nbsp;&nbsp;&nbsp;&nbsp;```Multiplica um vetor por um escalar.```<br/>
+<b>operator /</b>&nbsp;&nbsp;&nbsp;&nbsp;```Divide um vetor por um escalar.```<br/>
+<b>operator ==</b>&nbsp;&nbsp;&nbsp;&nbsp;```Retorna verdadeiro se dois vetores forem iguais.```<br/>
 <b>operator !=</b>&nbsp;&nbsp;&nbsp;&nbsp;```Retorna verdadeiro se os vetores forem diferentes.```<br/>
