@@ -7,8 +7,8 @@ O Box Collider é uma colisão básica em forma de cubo primitivo.
 
 ## **Propriedades**
 **size**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o Vector.one.```<br/>
-**min**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o Vector3 .```<br/>
-**max**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o Vector3 .```<br/>
+**min**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o Vector3.```<br/>
+**max**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o Vector3.```<br/>
 
 ## **Funções Públicas**
 **GetSize**&nbsp;&nbsp;&nbsp;&nbsp;```Retorna o Vector3 .```<br/>
