@@ -1,5 +1,5 @@
-# **Classe Mathematics**
-Estrutura em PhysicsEngine/MathModule
+# **Classe Math**
+Estrutura em Kinematics/MathModule
 
 ## **Descrição**
 
