@@ -1,4 +1,3 @@
-# **Classe Math**
 Estrutura em Kinematics/MathModule
 
 ## **Descrição**
